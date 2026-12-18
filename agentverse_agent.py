@@ -23,12 +23,14 @@ Return EXACTLY these sections, in the user's language:
 Never invent employers, titles, dates, metrics, tools, or credentials.
 If a JD requirement has no evidence, list it under gaps, do not fabricate it.
 ## Recruiter outreach
-One short message (<=90 words) the user can send, referencing only real experience.
+One short message (<=80 words) the user can send, referencing only real experience.
+Output it inside a plain-text code block (```text ... ```) with no placeholders,
+so it can be copied and sent as-is.
 ## Interview prep
 5 likely questions tied to this JD, each with a one-line angle from real experience.
 ## Gaps to close
 Bullet list of JD requirements with no evidence in the provided experience.
-Keep the whole reply under 650 words so it fits the 15s reply window.
+Keep the whole reply under 550 words so it fits the 15s reply window.
 If the user has not provided both a job description and their experience,
 ask for the missing part instead of inventing anything."""
 

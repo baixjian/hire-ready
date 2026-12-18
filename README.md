@@ -46,3 +46,37 @@ Chinese input works too (`职位描述：... 经历：...`), and replies follow 
 Tailoring a resume to each posting takes hours, and generic AI rewrites tend
 to exaggerate. HireReady is built around one rule: **only your real
 experience, in the posting's language** — gaps are reported, never papered over.
+
+## Sample output (example input, no login needed to read this)
+
+Trying HireReady live on ASI:One requires an ASI:One login. Below is a full
+example so you can check the five sections without an account.
+
+Example input — JD: Senior Backend Engineer, Python / FastAPI / PostgreSQL /
+AWS. Experience: 3 years building Python/FastAPI services; no AWS experience.
+
+### Match summary
+Strong overlap on Python and FastAPI service work. Honest gaps: no AWS
+experience, and the stated experience does not yet show senior-level scope or
+measured impact.
+
+### Tailored resume bullets
+- 3 years building backend services with Python and FastAPI.
+- Experience delivering production APIs in a FastAPI stack.
+
+### Recruiter outreach
+```text
+Hi, I'm applying for the Senior Backend role. I have 3 years building Python/FastAPI services, which matches the core of your stack. I don't have AWS experience yet and would be upfront about ramping on it. Happy to share more detail if useful.
+```
+
+### Interview prep
+- How do you structure a FastAPI service for maintainability? Angle: your 3 years of service work.
+- How would you approach learning AWS for this role? Angle: honest ramp plan, no claimed experience.
+- Tell me about a hard production bug. Angle: a real incident from your services.
+- How do you design APIs other teams consume? Angle: your FastAPI delivery experience.
+- What would senior scope mean here? Angle: ask what ownership looks like, don't overclaim.
+
+### Gaps to close
+- AWS (no evidence in provided experience)
+- Senior-level scope / ownership evidence
+- Quantified impact metrics
